@@ -31,7 +31,7 @@ An enterprise AI transformation proposal and executive board pitch for a mid-siz
 
 | File | Description |
 |---|---|
-| `AI_Business_Transformation_Proposal_20pp.docx` | The full proposal (18 to 20 pages) |
+| `AI_Business_Transformation_Proposal_20pp.docx` | The full proposal (20 to 30 pages) |
 | `README.md` | This file |
 
 ## Limitations
