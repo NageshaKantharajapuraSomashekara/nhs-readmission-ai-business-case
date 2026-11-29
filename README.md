@@ -8,6 +8,8 @@ An enterprise AI transformation proposal and executive board pitch for a mid-siz
 
 Completed the **Level 4 Skills Bootcamp: Applied AI for Business Transformation**, delivered by Primed Talent and commissioned by York and North Yorkshire Combined Authority. Certificate dated 20 October 2026. See [`Certficate/`](Certficate/).
 
+**Thank you to Primed Talent** and York and North Yorkshire Combined Authority for the training, support and opportunity that made this capstone project possible.
+
 ## The proposal in brief
 
 - **Problem:** about 11.4% of patients with diabetes are readmitted as an emergency within 30 days of discharge. Follow-up is booked in arrival order, so only 25% of the highest-risk patients were seen within 7 days in a simulated clinic at 80% of demand.
